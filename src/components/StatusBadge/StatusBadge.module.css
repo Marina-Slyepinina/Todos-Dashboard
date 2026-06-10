@@ -1,0 +1,15 @@
+.badge {
+  display: inline-block;
+  padding: 6px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.completed {
+  background: #dcfce7;
+  color: var(--done-text);
+}
+.active {
+  background: #fef3c7;
+  color: var(--pending-text);
+}

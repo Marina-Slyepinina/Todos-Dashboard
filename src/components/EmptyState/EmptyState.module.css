@@ -1,0 +1,10 @@
+.emptyState {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-muted);
+}
+.emptyState p {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}

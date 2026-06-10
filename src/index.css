@@ -1,0 +1,21 @@
+@import "./reset.css";
+
+:root {
+  --bg: #f8f9fb;
+  --white: #ffffff;
+  --accent: #bfd8f7;
+  --text: #1a202c;
+  --text-muted: #718096;
+  --primary: #497ebf;
+  --primary-hover: #679ddf;
+  --done-bg: #f0fdf4;
+  --done-text: #16a34a;
+  --pending-text: #d97706;
+  --radius: 8px;
+}
+
+body {
+  font-family: Montserrat, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
