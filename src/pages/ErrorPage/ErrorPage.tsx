@@ -1,5 +1,5 @@
 import { isRouteErrorResponse, useNavigate, useRouteError } from "react-router";
-import { Container } from "../Container/Container";
+import { Container } from "../../components/Container/Container";
 import css from "./ErrorPage.module.css";
 
 export const ErrorPage = () => {
