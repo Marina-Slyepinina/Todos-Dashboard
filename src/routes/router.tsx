@@ -5,7 +5,7 @@ import { TodosPage } from "../pages/TodosPage/TodosPage";
 import { TodoDetailPage } from "../pages/TodoDetailPage/TodoDetailPage";
 import { getAllTodos, getTodoById } from "../api/todos";
 import { getUsers } from "../api/users";
-import { ErrorPage } from "../components/ErrorPage/ErrorPage";
+import { ErrorPage } from "../pages/ErrorPage/ErrorPage";
 
 export interface TodosLoaderData {
   todos: Todo[];
